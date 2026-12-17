@@ -2,7 +2,7 @@
 
 A simple offline to-do list app that installs on your phone. No sign-in, no server and no database: tasks are saved on the device with the browser's `localStorage`.
 
-**Live demo:** https://aloissalinas.github.io/ace-todo/
+**Live demo:** https://salinasalois.github.io/ace-todo/
 
 ## Features
 - Create, view, edit and delete tasks (full CRUD)
